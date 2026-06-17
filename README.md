@@ -4,8 +4,8 @@ Unofficial Python integrations for MyUnity.
 
 ## Integrations
 
-- `myunity_visit_report_sent_to_office.py` - `visit_report_sent_to_office` (4 live events).
-- `myunity_read_visit_note.py` - `read_visit_note` (1 live events).
+- `myunity_visit_report_sent_to_office.py` - `visit_report_sent_to_office`.
+- `myunity_read_visit_note.py` - `read_visit_note`.
 
 ## Usage
 
